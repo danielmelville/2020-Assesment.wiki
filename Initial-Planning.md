@@ -1,4 +1,4 @@
-first, I considered differing ideas for my game.
+First, I considered differing ideas for my game.
 
 I ultimately decided to make a board/card game themed game. The player will play as a chess piece and will shoot dice at incoming decks of playing cards.
 
@@ -8,4 +8,8 @@ http://honeycreekschool.org/k-1/files/2015/11/The-benefits-of-playing-card-games
 
 My intended premise for the game is that the user will control a chess piece, and can use the left and right arrow keys to rotate the chess piece, and then use the forwards and backwards arrows to move the piece forwards/backwards respective to whichever direction they are facing at the time.
 
-Players
+Players should also be allowed to shoot dice at the decks of cards in order to remove them.
+
+I intend for the speed of the cards and thus the dificultly of the game to increase with time.
+
+My initial wireframe will be attatched.
